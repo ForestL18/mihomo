@@ -4,7 +4,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/metacubex/mihomo/common/structure"
+	"github.com/forestl18/mihomo/common/structure"
 )
 
 func TestXHTTPReceiveWindowValidation(t *testing.T) {
