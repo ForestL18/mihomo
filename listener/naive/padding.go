@@ -7,7 +7,7 @@ import (
 	"strings"
 	"sync"
 
-	"github.com/metacubex/mihomo/common/pool"
+	"github.com/forestl18/mihomo/common/pool"
 
 	"github.com/metacubex/http"
 	"github.com/metacubex/randv2"

@@ -9,7 +9,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/metacubex/mihomo/common/contextutils"
+	"github.com/forestl18/mihomo/common/contextutils"
 
 	"golang.org/x/exp/slices"
 )

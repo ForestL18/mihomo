@@ -13,7 +13,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/metacubex/mihomo/common/net/deadline"
+	"github.com/forestl18/mihomo/common/net/deadline"
 )
 
 const testPassword = "test streams over udp"

@@ -7,8 +7,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/metacubex/mihomo/common/utils"
-	"github.com/metacubex/mihomo/transport/tsubasa"
+	"github.com/forestl18/mihomo/common/utils"
+	"github.com/forestl18/mihomo/transport/tsubasa"
 )
 
 type TsubasaPeer struct {

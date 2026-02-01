@@ -12,10 +12,10 @@ import (
 	"testing"
 	"time"
 
-	"github.com/metacubex/mihomo/component/ca"
-	C "github.com/metacubex/mihomo/constant"
-	LC "github.com/metacubex/mihomo/listener/config"
-	"github.com/metacubex/mihomo/listener/sing"
+	"github.com/forestl18/mihomo/component/ca"
+	C "github.com/forestl18/mihomo/constant"
+	LC "github.com/forestl18/mihomo/listener/config"
+	"github.com/forestl18/mihomo/listener/sing"
 
 	"github.com/metacubex/http"
 	"github.com/metacubex/http/httptest"

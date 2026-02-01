@@ -5,9 +5,9 @@ import (
 	"net"
 	"time"
 
-	"github.com/metacubex/mihomo/common/pool"
-	"github.com/metacubex/mihomo/transport/socks5"
-	"github.com/metacubex/mihomo/transport/sudoku/tsudoku/mux"
+	"github.com/forestl18/mihomo/common/pool"
+	"github.com/forestl18/mihomo/transport/socks5"
+	"github.com/forestl18/mihomo/transport/sudoku/tsudoku/mux"
 )
 
 var errDeadline = errors.New("sudoku: deadline not supported")

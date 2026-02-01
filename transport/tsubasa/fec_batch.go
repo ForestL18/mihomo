@@ -4,7 +4,7 @@ import (
 	"crypto/subtle"
 	"sync"
 
-	"github.com/metacubex/mihomo/common/once"
+	"github.com/forestl18/mihomo/common/once"
 
 	"github.com/klauspost/reedsolomon"
 )

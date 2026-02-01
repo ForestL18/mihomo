@@ -3,7 +3,7 @@
 // plane. See docs/protocol.md for the normative description.
 package sudoku
 
-import "github.com/metacubex/mihomo/transport/sudoku/internal/grid"
+import "github.com/forestl18/mihomo/transport/sudoku/internal/grid"
 
 // A Grid is a solved 4x4 sudoku; cell i (row i/4, column i%4) holds 0..3.
 type Grid = grid.Grid

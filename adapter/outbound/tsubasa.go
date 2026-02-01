@@ -10,10 +10,10 @@ import (
 	"strings"
 	"time"
 
-	"github.com/metacubex/mihomo/common/utils"
-	"github.com/metacubex/mihomo/component/dialer"
-	C "github.com/metacubex/mihomo/constant"
-	"github.com/metacubex/mihomo/transport/tsubasa"
+	"github.com/forestl18/mihomo/common/utils"
+	"github.com/forestl18/mihomo/component/dialer"
+	C "github.com/forestl18/mihomo/constant"
+	"github.com/forestl18/mihomo/transport/tsubasa"
 )
 
 type Tsubasa struct {

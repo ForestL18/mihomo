@@ -7,7 +7,7 @@ import (
 	"math/rand"
 	"testing"
 
-	"github.com/metacubex/mihomo/common/once"
+	"github.com/forestl18/mihomo/common/once"
 )
 
 // Keep the original table-based implementation independent of reedsolomon
