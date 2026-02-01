@@ -5,10 +5,10 @@ import (
 	"fmt"
 	"strconv"
 
-	"github.com/metacubex/mihomo/component/ech"
-	"github.com/metacubex/mihomo/transport/sudoku"
-	"github.com/metacubex/mihomo/transport/sudoku/tsudoku/session"
-	"github.com/metacubex/mihomo/transport/vless/encryption"
+	"github.com/forestl18/mihomo/component/ech"
+	"github.com/forestl18/mihomo/transport/sudoku"
+	"github.com/forestl18/mihomo/transport/sudoku/tsudoku/session"
+	"github.com/forestl18/mihomo/transport/vless/encryption"
 
 	"github.com/gofrs/uuid/v5"
 )

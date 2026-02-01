@@ -1,6 +1,6 @@
 package sudoku
 
-import "github.com/metacubex/mihomo/transport/sudoku/internal/grid"
+import "github.com/forestl18/mihomo/transport/sudoku/internal/grid"
 
 // Grid represents a 4x4 sudoku grid, with values 1..4
 type Grid [16]uint8

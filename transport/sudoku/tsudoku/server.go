@@ -11,10 +11,10 @@ import (
 	"strings"
 	"time"
 
-	N "github.com/metacubex/mihomo/common/net"
-	"github.com/metacubex/mihomo/transport/socks5"
-	"github.com/metacubex/mihomo/transport/sudoku/tsudoku/mux"
-	"github.com/metacubex/mihomo/transport/sudoku/tsudoku/session"
+	N "github.com/forestl18/mihomo/common/net"
+	"github.com/forestl18/mihomo/transport/socks5"
+	"github.com/forestl18/mihomo/transport/sudoku/tsudoku/mux"
+	"github.com/forestl18/mihomo/transport/sudoku/tsudoku/session"
 
 	"github.com/metacubex/http"
 	"github.com/metacubex/http/httputil"

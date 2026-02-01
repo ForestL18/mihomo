@@ -12,8 +12,8 @@ import (
 	"sync"
 	"sync/atomic"
 
-	"github.com/metacubex/mihomo/transport/sudoku/tsudoku/mux"
-	"github.com/metacubex/mihomo/transport/sudoku/tsudoku/session"
+	"github.com/forestl18/mihomo/transport/sudoku/tsudoku/mux"
+	"github.com/forestl18/mihomo/transport/sudoku/tsudoku/session"
 )
 
 // Datagrams is one UDP association, carried by a mux datagram stream or a

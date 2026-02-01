@@ -10,7 +10,7 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/metacubex/mihomo/transport/sudoku/tsudoku/session"
+	"github.com/forestl18/mihomo/transport/sudoku/tsudoku/session"
 )
 
 // Native UDP carries QUIC. Each client socket is one native UDP session:
